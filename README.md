@@ -2,6 +2,10 @@
 
 Plain lines like `Pressure (2026)` turn into a clean gallery of posters and covers.
 
+![Movies](images/example-movies.webp)
+
+![Albums](images/example-albums.webp)
+
 ![Movies, games and albums shown as a gallery](images/gallery.webp)
 
 ### Preview without leaving your notes
