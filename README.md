@@ -1,6 +1,6 @@
 ### Your movies, books, games and albums, as a wall of covers
 
-Plain lines like `Pressure (2026)` turn into a clean gallery of posters and covers.
+Plain lists turn into a clean gallery of posters and covers.
 
 ![Movies](images/example-movies.webp)
 
